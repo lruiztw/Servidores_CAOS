@@ -1,0 +1,14 @@
+{
+  "name": "CAOS",
+  "displayName": "CAOS Modpack",
+  "version": "1.0.0",
+  "mcVersion": "1.21.1",
+  "modloader": "neoforge",
+  "modloaderVersion": "21.1.228",
+  "author": "keo",
+  "description": "Modpack optimizado basado en Create para Minecraft 1.21.1",
+  "url": "",
+  "lastUpdated": "2026-06-05",
+  "modCount": 177,
+  "isPublic": true
+}
