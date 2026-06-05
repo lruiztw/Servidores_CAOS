@@ -4,5 +4,8 @@
   "modloader": "neoforge",
   "modloaderVersion": "21.1.228",
   "releaseDate": "2026-06-05",
-  "description": "CAOS Modpack - Create Optimized para Minecraft 1.21.1"
+  "description": "CAOS Modpack - Create Optimized para Minecraft 1.21.1",
+  "javaUrl": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.11%2B10/OpenJDK21U-jre_x64_windows_hotspot_21.0.11_10.zip",
+  "neoforgeUrl": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.228/neoforge-21.1.228-installer.jar",
+  "modpackUrl": "https://github.com/lruiztw/Servidores_CAOS/releases/download/v1.0.0/CAOS-Modpack-v2.zip"
 }
