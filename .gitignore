@@ -20,6 +20,7 @@ command_history.txt
 
 # Mod cache
 mods/mcef-cache/
+mods/mcef-libraries/
 config/yes_steve_model/cache/
 config/yes_steve_model/export/
 config/yes_steve_model/custom/
