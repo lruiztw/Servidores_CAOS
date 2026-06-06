@@ -33,3 +33,7 @@ vk_swiftshader*.json
 LICENSE*
 .minecraft/
 runtime/
+
+# Cache files
+yes_steve_model/cache/
+mcef-cache/
