@@ -35,5 +35,5 @@ LICENSE*
 runtime/
 
 # Cache files
-yes_steve_model/cache/
+config/yes_steve_model/cache/
 mcef-cache/
