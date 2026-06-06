@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "mcVersion": "1.21.1",
+  "modloader": "neoforge",
+  "modloaderVersion": "21.1.228",
+  "releaseDate": "2026-06-06",
+  "description": "CAOS Modpack - Create Optimized para Minecraft 1.21.1",
+  "gameDataUrl": "https://github.com/lruiztw/Servidores_CAOS/releases/download/v1.0.0/game-data-v1.0.0.zip",
+  "modpackUrl": "https://github.com/lruiztw/Servidores_CAOS/releases/download/v1.0.0/caos-modpack-v1.0.0.zip",
+  "manifestUrl": "https://raw.githubusercontent.com/lruiztw/Servidores_CAOS/main/manifest.json"
+}

@@ -1,0 +1,35 @@
+﻿# CAOS Modpack Repo
+.pg-native/
+downloads/
+dynamic-resource-pack-cache/
+logs/
+resourcepacks/
+saves/
+schematics/
+shaderpacks/
+debug/
+crash-reports/
+XaeroWaypoints_BACKUP*/
+*.log
+*.bat
+command_history.txt
+usercache.json
+ponders_watched.json
+options.txt
+servers.dat_old
+game-data*.zip
+caos-modpack*.zip
+CAOS-Launcher*.zip
+config.json
+CAOS Launcher.exe
+resources.pak
+resources/
+chrome_*.pak
+*.dll
+*.bin
+icudtl.dat
+vulkan-1.dll
+vk_swiftshader*.json
+LICENSE*
+.minecraft/
+runtime/
